@@ -4,15 +4,15 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PremierPrep Academy | From Learning to Earning</title>
-<meta name="description" content="PremierPrep Academy equips Africans with practical digital skills, AI proficiency, and career support to launch remote careers. Digital Marketing, Brand Design, and Virtual Assistance programs.">
+<meta name="description" content="PremierPrep Academy equips Africans with practical digital skills, AI proficiency, and career support to launch remote careers. Digital Marketing, Brand Design, Virtual Assistance, Project Management, and Product Design programs. Next cohort starts January 30.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* ==========================================================================
-   PremierPrep Academy — Design System (Brand-aligned)
+   PremierPrep Academy - Design System (Brand-aligned)
    Palette: Ink #111111 / Orange #E4572E / Tan #E7D6C1 / Paper #FAF7F2 / Grey #6B6B6B
-   Type: Inter (Light / Regular / Medium / Bold) — single family per brand guide
+   Type: Inter (Light / Regular / Medium / Bold) - single family per brand guide
    Tagline: "From Learning to Earning."
    ========================================================================== */
 
@@ -132,7 +132,7 @@ p{margin:0 0 1em;}
 @media (max-width:860px){
   .nav-toggle{display:block;}
   .nav-links{
-    position:fixed;inset:64px 0 0 0;background:var(--paper);
+    position:fixed;inset:104px 0 0 0;background:var(--paper);
     flex-direction:column;align-items:flex-start;padding:24px 28px;gap:20px;
     transform:translateY(-8px);opacity:0;pointer-events:none;transition:.2s ease;
     border-top:1px solid var(--line-soft);
@@ -161,7 +161,8 @@ p{margin:0 0 1em;}
 
 /* ---------- Hero ---------- */
 .hero{padding:80px 0 60px;position:relative;overflow:hidden;}
-.hero-inner{max-width:760px;}
+.hero-inner{max-width:var(--max);}
+.hero-inner > *{max-width:760px;}
 .hero h1{font-size:clamp(36px,5.2vw,60px);}
 .hero .lede{font-size:18.5px;color:var(--ink-soft);max-width:52ch;margin-bottom:30px;}
 .hero-cta-row{display:flex;gap:14px;flex-wrap:wrap;}
@@ -169,7 +170,7 @@ p{margin:0 0 1em;}
 /* ---------- Sections ---------- */
 .section{padding:84px 0;}
 .section-tight{padding:52px 0;}
-.section-head{max-width:640px;margin-bottom:46px;}
+.section-head{max-width:760px;margin-bottom:46px;}
 .section-head h2{font-size:clamp(28px,3.6vw,40px);}
 .section-head p{color:var(--ink-soft);font-size:17px;}
 .bg-ink{background:var(--ink);color:var(--paper);}
@@ -193,8 +194,10 @@ p{margin:0 0 1em;}
 .feature-item p{font-size:13.5px;color:var(--ink-soft);margin:0;}
 
 /* ---------- Program cards ---------- */
-.program-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
-@media (max-width:940px){.program-grid{grid-template-columns:1fr;}}
+.program-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:22px;}
+.program-grid .program-card{grid-column:span 2;}
+.program-grid .program-card:nth-child(n+4){grid-column:span 3;}
+@media (max-width:940px){.program-grid{grid-template-columns:1fr;}.program-grid .program-card,.program-grid .program-card:nth-child(n+4){grid-column:auto;}}
 .program-card{
   background:var(--paper-card);border:1px solid var(--line-soft);border-radius:var(--radius);
   padding:28px 26px;display:flex;flex-direction:column;gap:14px;
@@ -275,10 +278,6 @@ p{margin:0 0 1em;}
 .price-card .divider-dark{height:1px;background:rgba(250,247,242,.16);margin:22px 0;}
 .price-card .check-list li{color:rgba(250,247,242,.82);}
 .price-card .check-list li svg{color:var(--orange);}
-.selar-note{
-  margin-top:18px;font-size:12.5px;color:rgba(250,247,242,.55);
-  border:1px dashed rgba(250,247,242,.28);border-radius:10px;padding:12px 14px;
-}
 
 /* ---------- Forms ---------- */
 .form-card{background:var(--paper-card);border:1px solid var(--line-soft);border-radius:var(--radius);padding:34px;}
@@ -344,15 +343,86 @@ p{margin:0 0 1em;}
 }
 .underline-accent{text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:3px;text-underline-offset:4px;}
 
+
+/* ---------- Announcement bar ---------- */
+.announce{background:var(--ink);color:var(--paper);text-align:center;font-size:13px;font-weight:500;padding:9px 16px;}
+.announce strong{color:var(--orange);font-weight:700;}
+.announce a{text-decoration:underline;text-underline-offset:3px;margin-left:6px;font-weight:600;}
+
+/* ---------- Hero extras ---------- */
+.cohort-pill{display:inline-flex;align-items:center;gap:9px;background:var(--tan);color:var(--ink);font-size:13px;font-weight:600;padding:7px 14px;border-radius:100px;margin-bottom:22px;}
+.cohort-pill .dot{width:8px;height:8px;}
+.role-row{margin-top:40px;}
+.role-row .label{font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:12px;}
+.role-chips{display:flex;flex-wrap:wrap;gap:10px;}
+.role-chips span{background:var(--paper-card);border:1px solid var(--line);border-radius:100px;padding:8px 16px;font-size:14px;font-weight:600;}
+
+/* ---------- Program card meta ---------- */
+.meta-row{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;font-weight:600;color:var(--ink-faint);}
+.meta-row span{display:inline-flex;align-items:center;gap:6px;}
+.meta-row span::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--orange);}
+
+/* ---------- How it works ---------- */
+.how{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;counter-reset:step;}
+@media (max-width:900px){.how{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.how{grid-template-columns:1fr;}}
+.how-step{background:var(--paper-card);border:1px solid var(--line-soft);border-radius:var(--radius);padding:22px 20px;}
+.how-step .n{font-weight:800;font-size:13px;color:var(--orange);margin-bottom:12px;display:block;}
+.how-step h4{font-size:16px;margin-bottom:6px;}
+.how-step p{font-size:13.5px;color:var(--ink-soft);margin:0;}
+
+/* ---------- Certificate preview ---------- */
+.cert-wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center;}
+@media (max-width:860px){.cert-wrap{grid-template-columns:1fr;gap:34px;}}
+.cert{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;box-shadow:var(--shadow);}
+.cert-inner{border:2px solid var(--ink);border-radius:6px;padding:38px 30px;text-align:center;position:relative;}
+.cert-inner::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:var(--orange);}
+.cert .c-brand{font-weight:800;font-size:18px;margin-bottom:22px;}
+.cert .c-brand span{color:var(--orange);}
+.cert .c-kicker{font-size:11px;letter-spacing:.2em;font-weight:600;color:var(--ink-faint);text-transform:uppercase;}
+.cert h3{font-size:26px;margin:8px 0 18px;}
+.cert .c-small{font-size:12.5px;color:var(--ink-soft);margin:0;}
+.cert .c-name{font-size:28px;font-weight:800;margin:6px 0;padding-bottom:8px;border-bottom:1px solid var(--line);display:inline-block;min-width:60%;}
+.cert .c-prog{font-size:15px;font-weight:700;color:var(--orange-deep);margin:6px 0 22px;}
+.cert .c-foot{display:flex;justify-content:space-between;font-size:11px;color:var(--ink-faint);margin-top:18px;}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:820px;}
+.faq details{border-bottom:1px solid var(--line);padding:0;}
+.faq summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font-weight:600;font-size:17px;position:relative;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:26px;font-weight:400;color:var(--orange);transition:transform .2s ease;}
+.faq details[open] summary::after{content:"\2212";}
+.faq details p{color:var(--ink-soft);font-size:15.5px;padding:0 40px 22px 0;margin:0;}
+
+/* ---------- Small-screen footer fix ---------- */
+.footer-grid > div{min-width:0;}
+.footer-grid a{overflow-wrap:anywhere;}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr;gap:28px;}}
+
+/* ---------- Collapse inline two-column layouts on small screens ---------- */
+@media (max-width:860px){
+  .container[style*="1.6fr 1fr"]{grid-template-columns:1fr !important;gap:32px !important;}
+  .price-card{position:static;}
+}
+@media (max-width:760px){
+  [style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr !important;}
+}
+
+/* nav button keeps its padding (beats .nav-links a) */
+.nav-links a.nav-cta{padding:10px 20px;}
+.hero-inner > .role-row{max-width:none;}
+
 </style>
 </head>
 <body>
 
 <header class="site-header">
+  <div class="announce">Next cohort starts <strong>January 30</strong>.<a href="enroll.html">Enroll now</a></div>
   <nav class="nav">
     <a href="index.html" class="brand">
       <span class="brand-mark"><svg viewBox="0 0 32 32"><path d="M9 3h9.5a7 7 0 010 14H14v12H9V3z" fill="#111111"/><path d="M9 15.5L16 10v7.5L9 23V15.5z" fill="#E4572E"/></svg></span>
-      <span class="brand-word-1">Premier</span><span class="brand-word-2">Prep</span>
+      <span class="brand-word"><span class="brand-word-1">Premier</span><span class="brand-word-2">Prep</span></span>
     </a>
     <ul class="nav-links">
       <li><a href="index.html" class="active">Home</a></li>
@@ -375,6 +445,11 @@ p{margin:0 0 1em;}
       <div class="hero-cta-row">
         <a href="enroll.html" class="btn btn-primary">Enroll for the next cohort</a>
         <a href="programs.html" class="btn btn-outline">See the programs</a>
+      </div>
+      <div class="cohort-pill" style="margin-top:26px;margin-bottom:0;"><span class="dot"></span>Next cohort starts January 30</div>
+      <div class="role-row">
+        <div class="label">Train to become a</div>
+        <div class="role-chips"><span>Digital Marketer</span><span>Brand Designer</span><span>Virtual Assistant</span><span>Project Manager</span><span>Product Designer</span></div>
       </div>
     </div>
   </section>
@@ -433,7 +508,7 @@ p{margin:0 0 1em;}
     <div class="container">
       <div class="section-head reveal">
         <div class="eyebrow">Choose your track</div>
-        <h2>Three programs. Pick the one that fits.</h2>
+        <h2>Five programs. Pick the one that fits.</h2>
         <p>Every track runs on the same rigour, the same 8-week structure, and the same standard of tutoring, whichever skill you choose to specialise in.</p>
       </div>
 
@@ -442,6 +517,7 @@ p{margin:0 0 1em;}
           <span class="program-tag"><span class="dot"></span>Digital Marketing</span>
           <h3>Digital Marketing Career Program</h3>
           <p>Plan, write, and run campaigns across content, social, and email, then read the analytics that tell you what's working.</p>
+          <div class="meta-row"><span>8 weeks</span><span>Starts Jan 30</span><span>Certificate</span></div>
           <div class="price-line"><span class="was">₦80,000</span><span class="now">₦30,000</span><span class="save">Launch price</span></div>
           <div class="skills"><span>Content</span><span>Social</span><span>Copywriting</span><span>Analytics</span></div>
           <span class="card-cta">View curriculum <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
@@ -451,6 +527,7 @@ p{margin:0 0 1em;}
           <span class="program-tag"><span class="dot"></span>Brand Design</span>
           <h3>Brand Design Career Program</h3>
           <p>Build brand identities and visual systems clients trust on sight, using the same process working design studios follow.</p>
+          <div class="meta-row"><span>8 weeks</span><span>Starts Jan 30</span><span>Certificate</span></div>
           <div class="price-line"><span class="was">₦80,000</span><span class="now">₦30,000</span><span class="save">Launch price</span></div>
           <div class="skills"><span>Identity</span><span>Visual Systems</span><span>Design Tools</span></div>
           <span class="card-cta">View curriculum <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
@@ -460,8 +537,29 @@ p{margin:0 0 1em;}
           <span class="program-tag"><span class="dot"></span>Virtual Assistance</span>
           <h3>Virtual Assistance Career Program</h3>
           <p>Run the operational side of a remote business: calendars, inboxes, tools, and client communication, handled properly.</p>
+          <div class="meta-row"><span>8 weeks</span><span>Starts Jan 30</span><span>Certificate</span></div>
           <div class="price-line"><span class="was">₦80,000</span><span class="now">₦30,000</span><span class="save">Launch price</span></div>
           <div class="skills"><span>Admin Systems</span><span>Client Ops</span><span>Tools Stack</span></div>
+          <span class="card-cta">View curriculum <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+        </a>
+
+        <a href="program-project-management.html" class="program-card">
+          <span class="program-tag"><span class="dot"></span>Project Management</span>
+          <h3>Project Management Career Program</h3>
+          <p>Plan, run, and deliver projects on time: scoping, schedules, tools, and keeping a remote team moving.</p>
+          <div class="meta-row"><span>8 weeks</span><span>Starts Jan 30</span><span>Certificate</span></div>
+          <div class="price-line"><span class="was">₦80,000</span><span class="now">₦30,000</span><span class="save">Launch price</span></div>
+          <div class="skills"><span>Planning</span><span>Agile Basics</span><span>Tools</span><span>Reporting</span></div>
+          <span class="card-cta">View curriculum <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+        </a>
+
+        <a href="program-product-design.html" class="program-card">
+          <span class="program-tag"><span class="dot"></span>Product Design</span>
+          <h3>Product Design Career Program</h3>
+          <p>Turn real problems into products people can actually use: research, wireframes, UI in Figma, and a case study for your portfolio.</p>
+          <div class="meta-row"><span>8 weeks</span><span>Starts Jan 30</span><span>Certificate</span></div>
+          <div class="price-line"><span class="was">₦80,000</span><span class="now">₦30,000</span><span class="save">Launch price</span></div>
+          <div class="skills"><span>User Research</span><span>Wireframing</span><span>UI Design</span><span>Prototyping</span></div>
           <span class="card-cta">View curriculum <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
         </a>
       </div>
@@ -490,6 +588,67 @@ p{margin:0 0 1em;}
     </div>
   </section>
 
+  <!-- HOW IT WORKS -->
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">How it works</div>
+        <h2>From choosing a program to your first class.</h2>
+      </div>
+      <div class="how reveal">
+        <div class="how-step"><span class="n">01</span><h4>Choose</h4><p>Pick the program that fits where you're headed.</p></div>
+        <div class="how-step"><span class="n">02</span><h4>Enroll</h4><p>Fill the form and pay securely online. No interview.</p></div>
+        <div class="how-step"><span class="n">03</span><h4>Join</h4><p>Get your welcome email, WhatsApp community, and Google Classroom invite.</p></div>
+        <div class="how-step"><span class="n">04</span><h4>Learn and build</h4><p>Live classes, weekly assignments, and real projects for your portfolio.</p></div>
+        <div class="how-step"><span class="n">05</span><h4>Graduate</h4><p>Present your capstone and leave with a certificate and a portfolio.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATE -->
+  <section class="section bg-tan">
+    <div class="container cert-wrap">
+      <div class="reveal">
+        <div class="eyebrow">Your certificate</div>
+        <h2 style="font-size:clamp(28px,3.6vw,40px);">Graduate with a certificate you can actually use.</h2>
+        <p style="color:var(--ink-soft);font-size:17px;">Finish your capstone and portfolio review in Week 8 and you get a PremierPrep certificate. Put it on your CV and LinkedIn, right next to the portfolio that backs it up.</p>
+        <a href="enroll.html" class="btn btn-primary" style="margin-top:8px;">Enroll for the next cohort</a>
+      </div>
+      <div class="cert reveal">
+        <div class="cert-inner">
+          <div class="c-brand">Premier<span>Prep</span> Academy</div>
+          <div class="c-kicker">Certificate of Completion</div>
+          <h3>This certifies that</h3>
+          <div class="c-name">Your Name Here</div>
+          <p class="c-small">has successfully completed the</p>
+          <div class="c-prog">Career Program</div>
+          <div class="c-foot"><span>From Learning to Earning.</span><span>PremierPrep Academy</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Questions</div>
+        <h2>The things people ask before enrolling.</h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>Do I need experience?</summary><p>No. Every program starts from the basics and builds up through projects, so you're learning by doing from week one.</p></details>
+        <details><summary>When does the next cohort start?</summary><p>January 30. Orientation comes first, then live classes begin.</p></details>
+        <details><summary>How much does it cost?</summary><p>₦30,000 per program right now. That's our launch price, down from ₦80,000.</p></details>
+        <details><summary>Is there an interview or application?</summary><p>No. Pick a program, fill the enrollment form, pay, and you're in.</p></details>
+        <details><summary>Is it online?</summary><p>Yes. Classes are live online, assignments and resources live in Google Classroom, and your cohort has its own WhatsApp community.</p></details>
+        <details><summary>What do I need to take part?</summary><p>A laptop and a steady internet connection. That's it.</p></details>
+        <details><summary>Will I get a certificate?</summary><p>Yes. You get a certificate at graduation in Week 8, after your capstone project and portfolio review.</p></details>
+        <details><summary>What happens after I pay?</summary><p>You get a welcome email, an invite to the WhatsApp community, and a Google Classroom invitation before orientation begins.</p></details>
+        <details><summary>Which program should I pick?</summary><p>Start with what you already enjoy. Words and strategy point to Digital Marketing. Visuals point to Brand Design or Product Design. Organising people and work points to Virtual Assistance or Project Management. <a href="programs.html" style="color:var(--orange-deep);font-weight:600;">Compare them side by side.</a></p></details>
+      </div>
+    </div>
+  </section>
+
   <!-- LEAD MAGNET -->
   <section class="section-tight">
     <div class="container">
@@ -512,11 +671,11 @@ p{margin:0 0 1em;}
   <section class="section" style="padding-top:0;">
     <div class="container">
       <div class="reveal" style="background:var(--orange);border-radius:20px;padding:56px 48px;color:#fff;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;">
-        <div style="max-width:460px;">
-          <h2 style="color:#fff;font-size:30px;margin-bottom:10px;">Enrollment for the next cohort is open.</h2>
-          <p style="color:rgba(255,255,255,.86);margin:0;">30 to 50 seats. We'd rather deliver an exceptional cohort than a crowded one.</p>
+        <div style="max-width:480px;">
+          <h2 style="color:#fff;font-size:30px;margin-bottom:10px;">Next cohort starts January 30.</h2>
+          <p style="color:rgba(255,255,255,.86);margin:0;">Enrollment is open. 30 to 50 seats, because we'd rather deliver an exceptional cohort than a crowded one.</p>
         </div>
-        <a href="enroll.html" class="btn btn-dark">Start your enrollment</a>
+        <a href="enroll.html" class="btn btn-dark">Secure your seat</a>
       </div>
     </div>
   </section>
@@ -540,6 +699,8 @@ p{margin:0 0 1em;}
           <li><a href="program-digital-marketing.html">Digital Marketing</a></li>
           <li><a href="program-brand-design.html">Brand Design</a></li>
           <li><a href="program-virtual-assistant.html">Virtual Assistance</a></li>
+          <li><a href="program-project-management.html">Project Management</a></li>
+          <li><a href="program-product-design.html">Product Design</a></li>
         </ul>
       </div>
       <div>
@@ -568,13 +729,16 @@ p{margin:0 0 1em;}
 </footer>
 
 <script>
-// PremierPrep Academy — shared behaviour
+// PremierPrep Academy - shared behaviour
 
-// Mainstack checkout links per program.
+// Payment links per program. Each one points to the program's Nestuge checkout page.
+// To use a different gateway later, just replace these URLs.
 const PAYMENT_LINKS = {
-  'digital-marketing': 'https://mainstack.com/p/premierprep-digital-marketing-program',
-  'brand-design': 'https://mainstack.com/p/premierprep-brand-design-program',
-  'virtual-assistant': 'https://mainstack.com/p/premierprep-virtual-assistance-program'
+  'digital-marketing': 'https://nestuge.com/premierprepdigitalmarketing',
+  'brand-design': 'https://nestuge.com/premierprepbranddesign',
+  'virtual-assistant': 'https://nestuge.com/premierprepva',
+  'project-management': 'https://nestuge.com/premierprepprojectmanagement',
+  'product-design': 'https://nestuge.com/premierprepproductdesign'
 };
 
 // Google Apps Script web app URL that writes enrollment form submissions into Google Sheets.
